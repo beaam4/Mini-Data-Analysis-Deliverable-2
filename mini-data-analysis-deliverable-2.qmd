@@ -154,7 +154,7 @@ All of your plots should follow the guidelines presented in class with clear axi
 
 **Primary Question:** Is there a relationship between flirts with partner and age?
 
-Task: 
+Task: G3
 
 
 ```{r}
@@ -175,7 +175,7 @@ There appears to be a relationship between age and flirting frequency. Responden
 
 Does this relationship differ by income?
 
-Task:
+Task: G6
 
 
 ```{r}
@@ -267,10 +267,10 @@ visualize(bootstrap_distribution) + shade_confidence_interval(endpoints = confid
 ```
 ---------------------------->
 
-<!-----------------------------------------------------------------
+
 I chose to use bootstrapping to construct a 95% confidence interval for the difference in mean age between respondents who never flirt with their partners and those who flirt every day. Based on the results, I am 95% confident that respondents who never flirt are, on average, between 5.79 and 11.55 years older than those who flirt every day. Since the confidence interval does not contain zero, this further supports the conclusion from my hypothesis test in section 3.2.
 
------------->
+
 
 # Task 4: Reading and writing data
 
